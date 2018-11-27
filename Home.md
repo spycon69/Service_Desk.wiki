@@ -10,11 +10,11 @@ Purpose
 The purpose of this process is to define and describe:
 
 1.	The supported products, services and staffing
-2.	The Helpdesk tools
+2.	The help-desk tools
 3.	The levels of support
 4.	The priority levels and response times
 5.	The personnel profiles and responsibilities
-6.	The Helpdesk procedure
-7.	The Limitations of service
+6.	The help-desk procedure
+7.	The limitations of service
 
 
