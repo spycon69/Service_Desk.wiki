@@ -36,7 +36,9 @@ Therefore, based on:
 * The increasing trend
 * The proposed Priority Levels and Response Times 
 
-The Help-desk Support Office will require two (2) agents 
+The Help-desk Support Office will require two (2) agents:
+
+![](https://drive.google.com/open?id=18VvleyW1IvpSJJIeMqSRA6pbKLp8i7IS)
 
 
 
