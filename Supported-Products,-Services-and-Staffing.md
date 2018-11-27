@@ -23,9 +23,10 @@ The Help-desk support is provided on a Monday-Friday basis and within working ho
 
 Based on the Help-desk support statistics for the period Sep 2017-Sep 2018 the total number of support requests was:
 
-CO2MPAS (Tier-1 & Tier-2) requests= 250
-VECTO (Tier-1) requests=220 
-Total=470 requests for both systems. 
+* CO2MPAS (Tier-1 & Tier-2) requests= 250
+* VECTO (Tier-1) requests=220 
+* Total=470 requests for both systems
+
 
 On a daily basis an average of 4 hours was allocated to both systems. 
 
