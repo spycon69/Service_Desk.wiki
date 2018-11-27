@@ -38,8 +38,5 @@ Therefore, based on:
 
 The Help-desk Support Office will require two (2) agents:
 
-![](https://drive.google.com/file/d/18VvleyW1IvpSJJIeMqSRA6pbKLp8i7IS/view?usp=sharing)
-
-
 
 
